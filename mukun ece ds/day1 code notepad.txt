@@ -1,0 +1,92 @@
+"""#program1
+age=int(input("enter your age here ---> "))
+print("your age is----> ", age)
+if age>18:
+    print("you are elidgble for your application to liscense")
+else:
+    print("you are not elidgble for your liscense application criteria")
+print()"""
+#----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+"""#program2
+num=int(input("enter the number to be checked"))
+if num>=0:
+    print("the number entered is a positive number")
+else:
+    print("the number is a negative number")"""
+#----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+"""#program3
+a=int(input("enter the value1----> "))
+b=int(input("enter the value2----> "))
+print(a+b,"is the result of the sum of values entered")"""
+#---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+"""#program4
+x=int(input("enter the number to be checked----> "))
+if x%2==0:
+    print("the number is a even number")
+else:
+    print("the number entered is an odd number")"""
+
+#---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+"""#program5_calculator(func)
+def sum(a,b):
+    x=a+b
+    print(x)
+def sub(a,b):
+    y=a-b
+    print(y)
+def prod(a,b):
+    z=a*b
+    print(z)
+def div(a,b):
+    w=a//b
+    print(w)
+def powr(a,b):
+    e=a**b
+    print(e)
+#main.py
+val1=int(input("enter the value1"))
+val2=int(input("enter the value2"))
+add=sum(val1,val2)
+subr=sub(val1,val2)
+multi=prod(val1,val2)
+divide=div(val1,val2)
+exp=powr(val1,val2)
+print(add,subr,multi,divide,exp)"""
+
+#-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+"""#program6
+orders=int(input("enter the no.of.orders----->"))
+if orders>=20:
+    print("yahhh! you have won a 75% offer coupon")
+elif orders>=15:
+    print("yahh! you have won a 50% offer coupon")
+else:
+    print("Oops! better luck next time...")"""
+
+#-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+"""#program7
+stu=input("enter the name of the student---->")
+mark=float(input("enter the mark of the student : "))
+if mark>=90:
+    print("Rank 'A'")
+elif mark>=70:
+    print("Rank 'B'")
+else:
+    print("Rank 'c'")"""
+    
+#-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+"""#program8
+lst=list(input("enter the list-----> "))
+l=input("enter the value to be checked------> ")
+if l in lst:
+    print("yes it is present")
+else:
+    print("no it is not there")"""
+
+#--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
